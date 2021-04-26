@@ -1,4 +1,4 @@
-# Home
+# [Home](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki)
 
 # Meeting Record
 
