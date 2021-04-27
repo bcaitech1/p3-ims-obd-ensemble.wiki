@@ -7,7 +7,7 @@
 # Experimentation Record
 
 - [김기민](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EA%B9%80%EA%B8%B0%EB%AF%BC%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
-- [김준철]()
+- [김준철](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EA%B9%80%EC%A4%80%EC%B2%A0%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
 - [김형민]()
 - [송누리]()
 - [이주영]()
