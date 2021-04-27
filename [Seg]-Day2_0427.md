@@ -107,7 +107,7 @@ train_transform = A.Compose([
 ### 주영님
 
 - 캐글이랑 똑같은 하이퍼 파라미터로 실험 중  \
-UNet + EfficientNet,  batch accumulation 16마다?? (못 들었습니다ㅜㅜ) \
+UNet + EfficientNet, batch_size=16, accumulation_step=2 \
 Dice Loss. 10에폭 째 돌리는 중.
 
 ---
