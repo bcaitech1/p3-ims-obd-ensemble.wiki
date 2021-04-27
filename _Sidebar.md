@@ -3,6 +3,7 @@
 # Meeting Record
 
 - [1일차](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%5BSeg%5D-Day1_0426)
+- [2일차](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/_new)
 
 # Experimentation Record
 
