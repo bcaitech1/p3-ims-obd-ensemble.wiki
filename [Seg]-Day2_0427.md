@@ -115,7 +115,7 @@ Dice Loss. 10에폭 째 돌리는 중.
 ### 민정님
 
 - 깃 사용법 pdf 1~7페이지  \
-  private repo라서 서버에 ssh 등록 안 해두면 git clone할 때마다 에러 발생!! \
+  private repo라서 서버에 ssh 등록 안 해두면 git clone할 때마다 에러 발생!!
 - **무조건 git pull origin - commit - git push 본인브랜치 하는 습관!!  main은 건드리지 말자!!**  \
   git remote add origin [repo주소] \
   git push origin(=repo주소) 본인브랜치
