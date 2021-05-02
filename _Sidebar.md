@@ -7,6 +7,7 @@
 - [3일차](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%5BSeg%5D-Day3_0428)
 - [4일차](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%5BSeg%5D-Day4_0429)
 - [5일차](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%5BSeg%5D-Day5_0430)
+- [주말](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%5BSeg%5D-Day7_0502)
 
 # Experimentation Record
 
