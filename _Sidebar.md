@@ -21,4 +21,4 @@
 - [이주영](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EC%9D%B4%EC%A3%BC%EC%98%81%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
 - [조민정](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EC%A1%B0%EB%AF%BC%EC%A0%95%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
 
-- [김준철](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EA%B9%80%EC%A4%80%EC%B2%A0%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
+- [김준철](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/_new)
