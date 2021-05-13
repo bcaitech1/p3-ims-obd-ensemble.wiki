@@ -14,11 +14,11 @@
 
 # Experimentation Record
 
-- [김기민-SEG](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EA%B9%80%EA%B8%B0%EB%AF%BC%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
-- [김준철-SEG](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EA%B9%80%EC%A4%80%EC%B2%A0%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
-- [김형민-SEG](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EA%B9%80%ED%98%95%EB%AF%BC%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
-- [송누리-SEG](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EC%86%A1%EB%88%84%EB%A6%AC%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
-- [이주영-SEG](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EC%9D%B4%EC%A3%BC%EC%98%81%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
-- [조민정-SEG](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EC%A1%B0%EB%AF%BC%EC%A0%95%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
+- [김기민-Segmentation](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EA%B9%80%EA%B8%B0%EB%AF%BC%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
+- [김준철-Segmentation](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EA%B9%80%EC%A4%80%EC%B2%A0%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
+- [김형민-Segmentation](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EA%B9%80%ED%98%95%EB%AF%BC%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
+- [송누리-Segmentation](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EC%86%A1%EB%88%84%EB%A6%AC%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
+- [이주영-Segmentation](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EC%9D%B4%EC%A3%BC%EC%98%81%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
+- [조민정-Segmentation](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EC%A1%B0%EB%AF%BC%EC%A0%95%EC%9D%98-%EC%8B%A4%ED%97%98-%EC%9D%BC%EC%A7%80)
 
-- [김준철-DET](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EA%B9%80%EC%A4%80%EC%B2%A0)
+- [김준철-Detection](https://github.com/bcaitech1/p3-ims-obd-ensemble/wiki/%EA%B9%80%EC%A4%80%EC%B2%A0)
